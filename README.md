@@ -64,37 +64,49 @@ src/
 
 ---
 
-## 💻 Cara Menjalankan Proyek Secara Lokal
+## 💻 Cara Mengklon (Clone) & Menjalankan Proyek di Lokal
 
-Ikuti langkah-langkah berikut untuk menjalankan platform Econesia di lingkungan pengembangan lokal Anda:
+Ikuti langkah-langkah berikut untuk mengunduh kode dari GitHub dan menjalankannya di lingkungan pengembangan lokal Anda:
 
 ### Prasyarat
-Pastikan Anda sudah menginstal [Node.js](https://nodejs.org/) (versi 18 ke atas sangat direkomendasikan) di komputer Anda.
+Pastikan Anda sudah menginstal [Node.js](https://nodejs.org/) (versi 18 ke atas sangat direkomendasikan) dan [Git](https://git-scm.com/) di komputer Anda.
 
 ### Langkah-Langkah:
 
-1. **Buka Terminal / Command Prompt** dan masuk ke direktori proyek Econesia:
+1. **Kloning Repositori**
+   Buka Terminal / Command Prompt Anda, tentukan folder kerja Anda, lalu jalankan perintah:
    ```bash
-   cd c:/xampp/htdocs/econesia
+   git clone https://github.com/wayanjanuarta25/econesia.git
    ```
 
-2. **Instalasi Dependensi**
-   Unduh dan instal seluruh pustaka (library) yang dibutuhkan dengan menjalankan perintah:
+2. **Masuk ke Direktori Proyek**
+   ```bash
+   cd econesia
+   ```
+
+3. **Instalasi Dependensi**
+   Unduh dan pasang seluruh pustaka (library) pendukung proyek dengan menjalankan perintah:
    ```bash
    npm install
    ```
 
-3. **Jalankan Dev Server**
-   Mulai server pengembangan lokal dengan perintah:
+4. **Jalankan Dev Server**
+   Mulai server pengembangan lokal menggunakan Vite:
    ```bash
    npm run dev
    ```
 
-4. **Akses Aplikasi**
-   Setelah server berjalan, buka browser Anda dan akses tautan berikut:
+5. **Akses Aplikasi di Browser**
+   Setelah server berjalan, buka browser Anda dan kunjungi tautan:
    ```text
    http://localhost:5173/
    ```
+
+### 🔄 Cara Mengambil Pembaruan Terbaru (Pull)
+Jika terdapat perubahan atau pembaruan kode terbaru di repositori GitHub, Anda dapat menarik (*pull*) pembaruan tersebut ke lokal Anda dengan menjalankan perintah berikut di dalam folder proyek:
+```bash
+git pull origin main
+```
 
 ---
 
